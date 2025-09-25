@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saurabh Kumar | Web Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+
+    /* Greeting modal animation */
+    .modal { transition: all 0.3s ease-in-out; transform: scale(0.95); opacity: 0; pointer-events: none; }
+    .modal.is-active { transform: scale(1); opacity: 1; pointer-events: auto; }
+
+    /* Image modal */
+    .image-modal { opacity: 0; pointer-events: none; transition: opacity 0.3s ease-in-out; }
+    .image-modal.visible { opacity: 1; pointer-events: auto; }
+
+    /* Slideshow fade */
+    .fade { animation: fadeEffect 1s ease-in-out; }
+    @keyframes fadeEffect { from { opacity: 0.4; } to { opacity: 1; } }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-white/70 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center p-4 gap-4 sm:gap-0">
+      <div class="text-2xl sm:text-3xl font-extrabold bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
+        Saurabh.dev
+      </div>
+      <div class="flex flex-col sm:flex-row gap-2 sm:gap-6">
+        <a href="#" class="font-medium text-gray-700 hover:text-blue-600 transition">Home</a>
+        <a href="#" class="font-medium text-gray-700 hover:text-blue-600 transition">Services</a>
+        <a href="#" class="font-medium text-gray-700 hover:text-blue-600 transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="pt-28 pb-16 bg-gradient-to-br from-blue-50 via-white to-purple-50">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center px-6">
+      <div>
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+          Hi, I’m <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Saurabh Kumar</span>
+        </h1>
+        <p class="text-base sm:text-lg md:text-xl text-gray-600 mb-6">
+          A passionate <b>Web Developer</b> who builds clean, modern, and user-friendly websites.  
+          I turn creative ideas into real-world digital experiences with modern tech.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <button class="px-6 py-3 bg-blue-600 text-white rounded-lg shadow-lg hover:bg-blue-700 transition w-full sm:w-auto">Hire Me</button>
+          <button class="px-6 py-3 bg-white border-2 border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 transition w-full sm:w-auto">Learn More</button>
+        </div>
+      </div>
+      <div class="flex justify-center mt-6 md:mt-0">
+        <img src="image.webp" class="rounded-2xl shadow-2xl w-full max-w-sm sm:max-w-md hover:scale-105 transition" alt="Profile Image">
+      </div>
+    </div>
+  </header>
+
+  <!-- Services Section -->
+  <section class="max-w-7xl mx-auto py-16 px-6">
+    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-12">My Services</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:-translate-y-2 transition">
+        <img src="card1.webp" class="rounded-lg mb-4 h-40 w-full object-cover">
+        <h3 class="text-xl font-bold mb-2">Web Development</h3>
+        <p class="text-gray-600">Modern, responsive, and scalable websites tailored to your needs.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:-translate-y-2 transition">
+        <img src="card2.webp" class="rounded-lg mb-4 h-40 w-full object-cover">
+        <h3 class="text-xl font-bold mb-2">Responsive Design</h3>
+        <p class="text-gray-600">Ensuring your website looks great across all devices.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:-translate-y-2 transition">
+        <img src="card3.webp" class="rounded-lg mb-4 h-40 w-full object-cover">
+        <h3 class="text-xl font-bold mb-2">Backend Services</h3>
+        <p class="text-gray-600">Robust server-side logic and database management.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="max-w-3xl mx-auto bg-white p-8 rounded-2xl shadow-xl text-center mb-16">
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4">Join My Community</h2>
+    <p class="text-gray-600 mb-6">Stay updated with my latest projects and insights.</p>
+    <form class="flex flex-col sm:flex-row gap-4 justify-center">
+      <input type="email" placeholder="Enter your email" required class="px-4 py-3 border rounded-lg flex-1">
+      <button class="px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-lg shadow-md hover:opacity-90 transition w-full sm:w-auto">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Utilities Section -->
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6 mb-16">
+    <section class="p-6 bg-white rounded-xl shadow-lg text-center">
+      <h3 class="text-lg font-bold mb-4">Color Change Button</h3>
+      <button id="colorButton" class="px-6 py-3 bg-blue-600 text-white rounded-lg w-full">Click Me</button>
+    </section>
+    <section class="p-6 bg-white rounded-xl shadow-lg text-center">
+      <h3 class="text-lg font-bold mb-4">Time-based Greeting</h3>
+      <button id="greetButton" class="px-6 py-3 bg-green-600 text-white rounded-lg w-full">Show Greeting</button>
+    </section>
+    <section class="p-6 bg-white rounded-xl shadow-lg text-center">
+      <h3 class="text-lg font-bold mb-4">Simple Calculator</h3>
+      <div class="flex gap-2 justify-center mb-4 flex-wrap">
+        <input id="num1" type="number" placeholder="Num 1" class="border px-3 py-2 rounded w-24">
+        <span class="text-xl font-bold">+</span>
+        <input id="num2" type="number" placeholder="Num 2" class="border px-3 py-2 rounded w-24">
+      </div>
+      <button id="addButton" class="px-6 py-2 bg-purple-600 text-white rounded-lg w-full sm:w-auto">Calculate</button>
+      <p class="mt-2">Result: <span id="result" class="font-bold text-purple-600">0</span></p>
+    </section>
+  </div>
+
+  <!-- Image Gallery -->
+  <section class="max-w-7xl mx-auto px-6 mb-16">
+    <h2 class="text-2xl font-bold text-center mb-8">Image Gallery</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <img src="image1.webp" class="rounded-lg shadow-lg cursor-pointer gallery-thumbnail">
+      <img src="image2.webp" class="rounded-lg shadow-lg cursor-pointer gallery-thumbnail">
+      <img src="image3.webp" class="rounded-lg shadow-lg cursor-pointer gallery-thumbnail">
+      <img src="image4.webp" class="rounded-lg shadow-lg cursor-pointer gallery-thumbnail">
+    </div>
+  </section>
+
+  <!-- Slideshow -->
+  <section class="bg-white py-12">
+    <h2 class="text-2xl font-bold text-center mb-6">Automatic Slideshow</h2>
+    <div class="flex justify-center">
+      <img id="slideshowImage" src="image1.webp" class="rounded-xl shadow-xl w-full max-w-2xl fade">
+    </div>
+  </section>
+
+  <!-- Greeting Modal -->
+  <div id="greetingModal" class="modal fixed inset-0 flex items-center justify-center bg-gray-900 bg-opacity-50 z-50">
+    <div class="bg-white p-6 rounded-lg shadow-lg max-w-sm w-full relative">
+      <button id="closeModal" class="absolute top-2 right-2 text-gray-500 hover:text-gray-700">&times;</button>
+      <p id="greetingMessage" class="text-center font-semibold text-lg"></p>
+    </div>
+  </div>
+
+  <!-- Image Modal -->
+  <div id="imageModal" class="image-modal fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-50">
+    <div class="relative max-w-4xl mx-auto">
+      <button id="closeImageModal" class="absolute -top-10 right-0 text-white text-4xl font-bold">&times;</button>
+      <img id="enlargedImage" class="max-w-full max-h-[90vh] rounded-xl shadow-2xl">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-16 text-center py-6 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+    <p>&copy; 2025 Saurabh Kumar. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline class="fixed top-0 left-0 w-full h-full object-cover -z-10 opacity-10">
+    <source src="bgvedio.mp4" type="video/mp4">
+  </video>
+
+  <!-- Scripts -->
+  <script>
+    // Color button
+    const colorButton = document.getElementById("colorButton");
+    colorButton.addEventListener("click", () => {
+      colorButton.classList.toggle("bg-blue-600");
+      colorButton.classList.toggle("bg-red-600");
+    });
+
+    // Greeting
+    const greetButton = document.getElementById("greetButton");
+    const greetingModal = document.getElementById("greetingModal");
+    const greetingMessage = document.getElementById("greetingMessage");
+    const closeModalButton = document.getElementById("closeModal");
+
+    greetButton.addEventListener("click", () => {
+      const h = new Date().getHours();
+      let msg = h < 12 ? "Good Morning!" : h < 18 ? "Good Afternoon!" : "Good Evening!";
+      greetingMessage.textContent = msg;
+      greetingModal.classList.add("is-active");
+    });
+    closeModalButton.addEventListener("click", () => greetingModal.classList.remove("is-active"));
+
+    // Calculator
+    document.getElementById("addButton").addEventListener("click", () => {
+      const n1 = parseFloat(document.getElementById("num1").value);
+      const n2 = parseFloat(document.getElementById("num2").value);
+      document.getElementById("result").textContent = isNaN(n1) || isNaN(n2) ? "Invalid" : n1 + n2;
+    });
+
+    // Gallery
+    const thumbs = document.querySelectorAll(".gallery-thumbnail");
+    const imageModal = document.getElementById("imageModal");
+    const enlargedImage = document.getElementById("enlargedImage");
+    const closeImageModal = document.getElementById("closeImageModal");
+
+    thumbs.forEach(img => {
+      img.addEventListener("click", () => {
+        enlargedImage.src = img.src;
+        imageModal.classList.add("visible");
+      });
+    });
+    closeImageModal.addEventListener("click", () => imageModal.classList.remove("visible"));
+    imageModal.addEventListener("click", e => { if (e.target === imageModal) imageModal.classList.remove("visible"); });
+
+    // Slideshow
+    const slideshowImage = document.getElementById("slideshowImage");
+    const slides = ["image1.webp","image2.webp","image3.webp","image4.webp"];
+    let index = 0;
+    setInterval(() => {
+      index = (index + 1) % slides.length;
+      slideshowImage.classList.remove("fade");
+      void slideshowImage.offsetWidth; // restart animation
+      slideshowImage.src = slides[index];
+      slideshowImage.classList.add("fade");
+    }, 3000);
+  </script>
+
+</body>
+</html>
